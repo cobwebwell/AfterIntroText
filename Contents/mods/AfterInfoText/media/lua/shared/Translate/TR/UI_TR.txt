@@ -1,0 +1,5 @@
+UI_TR = {
+    UI_Intro1 = "'İnsan ağaca benzer, ne kadar yükseğe ve aydınlığa çıkmak isterse,<LINE>o kadar kök salar yere, aşağılara, karanlığa, derinlere ve kötülüğe...'",
+    UI_Intro2 = "'Yeterince sık söylenen bir yalan, gerçeğe dönüşür.'",
+    UI_Intro3 = "'Her ne olursa olsun, son mermiyi kendin için sakla...'",
+}

@@ -1,5 +1,5 @@
 UI_TR = {
-    UI_Intro1 = "'Insan agaca benzer, ne kadar yuksege ve aydinliga cikmak isterse,'",
-    UI_Intro2 = "'o kadar kok salar yere, asagilara, karanliga, derinlere ve kotuluge...'",
-    UI_Intro3 = "'Yeterince sık söylenen bir yalan, gercege donusur.'",
+    UI_Intro1 = "'Insan agaca benzer, ne kadar yuksege ve aydinliga cikmak isterse...'",
+    UI_Intro2 = "'O kadar kok salar yere, asagilara, karanliga, derinlere ve kotuluge...'",
+    UI_Intro3 = "'Yeterince fazla soylenen bir yalan, gercege donusur.'",
 }

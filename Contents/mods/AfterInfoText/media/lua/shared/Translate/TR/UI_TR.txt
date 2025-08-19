@@ -1,8 +1,8 @@
 UI_TR = {
+    UI_ClickToSkip = "Ýþte böyle öldün.",
+    UI_Loading = "Ölümün hazýrlanýyor.",
     UI_Intro1 = "Ýnsan aðaca benzer, ne kadar yükseðe ve aydýnlýða çýkmak isterse..., 
     UI_Intro2 = "O kadar kök salar yere, aþaðýlara, karanlýða, derinlere ve kötülüðe.", 
     UI_Intro3 = "- Friedrich Nietzsche",
-    UI_ClickToSkip = "Ýþte böyle öldün.",
-    UI_Loading = "Ölümün hazýrlanýyor.",
     UI_mainscreen_version_steam = "AFTER - Versiyon %1 (Steam)",
 }

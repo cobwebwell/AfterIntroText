@@ -1,5 +1,8 @@
 UI_EN = {
-    UI_Intro1 = "'Insan agaca benzer, ne kadar yuksege ve aydinliga cikmak isterse...'",
-    UI_Intro2 = "'O kadar kok salar yere, asagilara, karanliga, derinlere ve kotuluge...'",
-    UI_Intro3 = "'Yeterince fazla soylenen bir yalan, gercege donusur.'",
+    UI_Intro1 = "Ýnsan aðaca benzer, ne kadar yükseðe ve aydýnlýða çýkmak isterse..., 
+    UI_Intro2 = "O kadar kök salar yere, aþaðýlara, karanlýða, derinlere ve kötülüðe.", 
+    UI_Intro3 = "- Friedrich Nietzsche",
+    UI_ClickToSkip = "Ýþte böyle öldün.",
+    UI_Loading = "Ölümün hazýrlanýyor.",
+    UI_mainscreen_version_steam = "After Roleplay - Versiyon %1 (Steam)",
 }
